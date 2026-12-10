@@ -72,7 +72,7 @@ Open Library offers a suite of APIs to help developers get up and running with i
 
 Everything profiled for Open Library is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/open-library/](https://apis.io/providers/open-library/)** — or go straight to one of the APIs or properties below.
 
-### APIs (13)
+### APIs (14)
 
 - [Open Library Search Inside API](https://apis.io/apis/open-library/open-library-search-inside-api/) — Full-text search across the millions of digitized books in the Internet Archive's collection, returning matching passages and book identifiers.
 - [Open Library Covers API](https://apis.io/apis/open-library/open-library-covers-api/) — Retrieve book and author cover images by Open Library ID, ISBN, OCLC, LCCN, or Goodreads ID, in small, medium, and large sizes.
@@ -87,6 +87,7 @@ Everything profiled for Open Library is published on APIs.io rather than in this
 - [Open Library Search.json API](https://apis.io/apis/open-library/open-library-search-json-api/) — The Search.json API from Open Library — 1 operation(s) for search.json.
 - [Open Library Subjects API](https://apis.io/apis/open-library/open-library-subjects-api/) — Retrieve books, works, and metadata grouped by subject (genre, topic, place, time, person) with paging and faceting.
 - [Open Library Works API](https://apis.io/apis/open-library/open-library-works-api/) — Retrieve work-level records (the abstract concept of a book independent of edition) by Open Library Work ID. Returns JSON, YAML, or RDF/XML.
+- [Open Library Books API](https://apis.io/apis/open-library/open-library-books-api/) — Retrieve a specific work or edition by identifier
 
 ### Published properties
 
@@ -97,6 +98,12 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Open Library Agentic Access](https://apis.io/agentic-access/open-library/open-library-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Open Library Context](https://apis.io/jsonld/open-library/open-library-context/)
 
 #### Collections (9)
 
@@ -111,6 +118,12 @@ Postman and Open Collection request collections.
 - [Open Library Authors Search.json API](https://apis.io/collections/open-library/open-open-library-search-json-api/)
 - [Open Library Authors Subjects API](https://apis.io/collections/open-library/open-open-library-subjects-api/)
 - [Open Library Authors Works API](https://apis.io/collections/open-library/open-open-library-works-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Open Library API Rules](https://apis.io/rules/open-library/open-library-rules/)
 
 #### Security (1)
 
@@ -142,24 +155,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://openlibrary.org/)
 - [Documentation](https://openlibrary.org/developers/api)
+- [Getting started](https://docs.openlibrary.org/developers/quick-start.html)
+- [Support](https://openlibrary.org/help)
+- [Changelog](https://github.com/internetarchive/openlibrary/releases)
 - [Blog](https://blog.openlibrary.org/)
 - [Terms of service](https://archive.org/about/terms.php)
 - [GitHub](https://github.com/internetarchive/openlibrary)
 
 ## API Evangelist rating
 
-**Kin Score 22.2** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 23.9** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 41.5 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 47.2 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 17.8** — agent-aware
+**Agent readiness 19.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -182,8 +198,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.8** — Education & Research
+**Regulatory alignment 3.9** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/open-library/](https://apis.io/providers/open-library/).
 
