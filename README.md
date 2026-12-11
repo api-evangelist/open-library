@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Open Library offers a suite of APIs to help developers get up and running with its data. This includes RESTful APIs that make Open Library data available in JSON, YAML, and RDF/XML formats, plus a Search Inside full-text search service, cover image endpoints, and read-protocol library lookup APIs. Most resources also expose machine-readable representations by appending .json, .yml, or .rdf to any Open Library URL.
+Open Library is an open, editable library catalog operated by the Internet Archive, aiming to create a web page for every book ever published. Its public APIs provide developers with programmatic access to bibliographic data, cover images, search capabilities, and user reading lists. The services return data in JSON, YAML, and RDF/XML formats and support endpoints for searching inside full‑text, retrieving covers, accessing author and edition records, and streaming recent catalog changes. These APIs enable integration of Open Library resources into applications, research tools, and digital libraries, fostering open access to the world’s published works.
 
 **Areas:** Authors · Books · Catalog · Covers · Library · Open Data · Reading Lists · Search · Subjects
 
